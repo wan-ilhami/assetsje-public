@@ -21,7 +21,7 @@ All data shown is generated demo data for a fictional company.
 - **Procurement and billing**: purchase requests and orders, vendor and telco bill tracking.
 - **People lifecycle**: joiner/mover/leaver workflows, equipment handover with e-signature, account requisitions.
 - **Floor plans and network topology**: desk-level hardware allocation and a switch/port dependency graph with outage blast-radius simulation.
-- **Governance**: role-based access, audit trail, software licence compliance, write-offs with destruction certificates.
+- **Governance**: role-based access on every endpoint, soft delete with a full audit trail, software licence compliance, write-offs with destruction certificates.
 
 ## Architecture
 
